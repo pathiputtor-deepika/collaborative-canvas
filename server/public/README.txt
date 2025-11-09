@@ -1,0 +1,1 @@
+Static hosting placeholder. Use separate client for development.
